@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:15
+    environment:
+      - POSTGRES_PASSWORD=secretpassword
+
+  web:
+    image:  
+      adminer
+    ports:
+      - "8080:8080"
+
+# # SOLUCION POR TERMINAL:
+
+# # Iniciar todos los servicios
+# docker compose up -d
+
+# # Ver estado de los servicios
+# docker compose ps
+
+# # Ver logs de todos los servicios
+# docker compose logs
+
+# # Ver logs solo de la base de datos
+# docker compose logs db
+
+# # Acceder a Adminer
+#   # Abrir http://localhost:8080 en el navegador
+#   # Conectarse con:
+#   # Sistema: PostgreSQL
+#   # Servidor: db
+#   # Usuario: postgres
+#   # Contraseña: secretpassword
+#   # Base de datos: postgres
+
+# # Detener todo
+# docker compose down
