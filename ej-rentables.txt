@@ -1,0 +1,18 @@
+
+PRACTICA 1 DOCKER
+
+1   -
+2   -
+3   -
+4   -
+5b  -
+9   -
+10     -
+
+PRACTICA 2 DOCKER COMPOSE
+
+1   .
+2   
+2B  
+5   
+6   
